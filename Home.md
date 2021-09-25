@@ -1,1 +1,1 @@
-Welcome to the FrontEndChallenge wiki!
+[Theme Info](theme)
