@@ -1,6 +1,6 @@
 #  Custom Theme and Styles
 
-## 1 Install or reference the relevant font family and styles you need 
+### 1 Install or reference the relevant font family and styles you need 
 Make sure you install the specific fonts you want to use in the project. You can install via a npm package manager or  adding the webfot lin the the `_document.js` header area:
 
 1. via npm package
@@ -24,7 +24,7 @@ copy the link and  added to it inside the `<Head> ` element inside the `_documen
 </Html>
 ```
 
-## 2 Update the Custom Theme to use the relevant Fonts:
+### 2 Update the Custom Theme to use the relevant Fonts:
 Locate the `typography.js` file located: `src/theme/foundations/typography.js`
 This file contains the `typography theme object`
 locate the  `typography.fonts` object, and replace  current fontfamiles with your new or different families.
@@ -35,7 +35,7 @@ locate the  `typography.fonts` object, and replace  current fontfamiles with you
     mono: `SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace`
   },
 ```
-## 3 Reference one of the `typography.fonts` keys  in  `src/theme/styles/textStyles.ja` file:
+### 3 Reference one of the `typography.fonts` keys  in  `src/theme/styles/textStyles.ja` file:
 
 For example: 
 if you want to set up a custom `textStyle` called `newstyle1` and you want it to use font family  assigned to the `heading` key (sora in above example) it would look like this:
@@ -54,13 +54,13 @@ newstyle1: {
 *fontSize, fontWeight, lineHeight can be referenced in the  `typography` object also*
 
 
-## 4 Use the new textStyle in the code like so:
+### 4 Use the new textStyle in the code like so:
 
 ```
 <Box textStyle='newstyle1' color='#00ff00'> Some text </Box>
 ```
 
-
+## Additional Links
 
 Using Fonts:
 https://chakra-ui.com/guides/using-fonts
